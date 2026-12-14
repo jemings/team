@@ -456,7 +456,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
       <dl><dt>켜려면</dt><dd>github.com 저장소 연결 + 서비스별 켜기 · 기본 꺼짐</dd><dt>환경</dt><dd>대상 커밋의 파일(읽기 전용, 실행 안 함)</dd><dt>이슈</dt><dd>개선·취약점 → 모두 백로그, 담당 없음</dd></dl>
       <p class="blind">못 보는 것: 실행해야 드러나는 동작(범위 밖)</p></article>
   </div>
-  <p class="easy"><b>왜 넷 다 필요한가</b>회귀는 사람이 써 둔 테스트만, 몽키는 dev에서 보이는 것만 잡는다. 코드에만 있는 문제는 지금 <b>아무도 보지 않는다</b> — 코드베이스 검토가 그 빈자리를 맡는다. 이것은 팀 규칙이 요구한 점검이 아니라 기획 결정(2026-12-10)이라, 요구사항에서 팀(T)이 아니라 기능(F) 행으로 둔다.</p>
+  <p class="easy"><b>왜 넷 다 필요한가</b>회귀는 사람이 써 둔 테스트만, 몽키는 dev에서 보이는 것만 잡는다. 코드에만 있는 문제는 지금 <b>아무도 보지 않고</b>, 코드베이스 검토가 그 빈자리를 맡는다.</p>
   <p class="easy"><b>켜는 것은 서비스 팀</b>저장소를 연결하지 않아도 지금 점검은 그대로 돈다. 새 점검은 모두 서비스 팀이 켜야 돌고, 기본은 꺼져 있다. 하나씩 따로 켤 수 있고, 회귀와 코드베이스 검토는 서비스 팀이 목록·첫 결과를 확인하기 전에는 이슈를 내지 않는다.</p>
 </div></section>
 
@@ -626,16 +626,16 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
   <div class="lanes">
     <section class="lane bad"><header><h3>지금</h3><span>서비스 = 운영 주소 하나</span></header>
       <ol>
-        <li class="x"><a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/process.md#p3-릴리스" target="_blank" rel="noopener">P3 Full 검증</a>은 "릴리스 대상을 올린 dev 서버에서 QA Agent 점검을 모두 실행"하라고 한다</li>
-        <li class="x">QA Agent에는 서비스의 dev 주소를 넣을 칸이 없다</li>
-        <li class="x">Full 검증 날, 확인할 결과가 여러 화면·이슈에 흩어져 있다</li>
+        <li class="x"><span><a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/process.md#p3-릴리스" target="_blank" rel="noopener">P3 Full 검증</a>은 "릴리스 대상을 올린 dev 서버에서 QA Agent 점검을 모두 실행"하라고 한다</span></li>
+        <li class="x"><span>QA Agent에는 서비스의 dev 주소를 넣을 칸이 없다</span></li>
+        <li class="x"><span>Full 검증 날, 확인할 결과가 여러 화면·이슈에 흩어져 있다</span></li>
       </ol>
       <footer>P3의 Full 검증을 QA Agent로 할 방법이 없다</footer></section>
     <section class="lane good"><header><h3>계획</h3><span>운영 + dev 두 환경</span></header>
       <ol>
-        <li>가용성·API 점검·평가를 <b>환경을 골라</b> 실행한다(기본은 운영)</li>
-        <li>dev 결과는 환경으로 나눠 기록하고, 운영의 장애 상태·알림·품질 비교 지표에 <b>합치지 않는다</b></li>
-        <li><b>Full 검증 보기</b>에 dev 환경 점검, 최근 회귀·몽키·코드베이스 검토 결과, 열린 <code>[QA]</code> 이슈를 모은다</li>
+        <li><span>가용성·API 점검·평가를 <b>환경을 골라</b> 실행한다(기본은 운영)</span></li>
+        <li><span>dev 결과는 환경으로 나눠 기록하고, 운영의 장애 상태·알림·품질 비교 지표에 <b>합치지 않는다</b></span></li>
+        <li><span><b>Full 검증 보기</b>에 dev 환경 점검, 최근 회귀·몽키·코드베이스 검토 결과, 열린 <code>[QA]</code> 이슈를 모은다</span></li>
       </ol>
       <footer>몽키를 위해 이미 받는 정보를 써서 등록 칸을 늘리지 않는다</footer></section>
   </div>
