@@ -865,7 +865,7 @@ td.none{color:var(--muted,#6b7280);vertical-align:middle;border-right:1px solid 
 </div></section>
 
 </main>
-<div class="hint" aria-hidden="true">↑ ↓ 슬라이드 이동</div>
+<div class="hint" aria-hidden="true">↑ ↓ ← → 슬라이드 이동</div>
 <script>
 const links=[...document.querySelectorAll('.rail a')];
 const sections=[...document.querySelectorAll('.slide')];
@@ -875,8 +875,10 @@ const current=()=>sections.findIndex(s=>{const r=s.getBoundingClientRect();retur
 addEventListener('keydown',e=>{
   if(e.target.closest('input,textarea,select,[contenteditable]'))return;
   const i=current();
-  if(['ArrowDown','PageDown',' '].includes(e.key)){e.preventDefault();if(i<sections.length-1)sections[i+1].scrollIntoView();}
-  if(['ArrowUp','PageUp'].includes(e.key)){e.preventDefault();if(i>0)sections[i-1].scrollIntoView();}
+  if(e.altKey||e.ctrlKey||e.metaKey)return; // Alt+← 뒤로 가기 등 브라우저 단축키는 그대로 둔다
+  if(['ArrowLeft','ArrowRight'].includes(e.key)&&e.target.closest('.week'))return; // 가로로 스크롤되는 표 안에서는 좌우 키를 표에 맡긴다
+  if(['ArrowDown','ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();if(i<sections.length-1)sections[i+1].scrollIntoView();}
+  if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();if(i>0)sections[i-1].scrollIntoView();}
 });
 </script>
 <script>
