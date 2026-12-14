@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>team — 발표 자료</title>
+<meta name="description" content="팀 동료에게 기획과 결정을 설명하는 발표 자료 모음." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f1f2f4;--panel:#fff;--ink:#1b2028;--ink-2:#3d4552;--muted:#5d6673;--line:#d5d9df;--accent:#2f6b5a;--accent-ink:#235446;--shadow:0 1px 2px rgba(27,32,40,.06),0 8px 24px rgba(27,32,40,.06);color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--paper:#14181d;--panel:#1a1f26;--ink:#e7eaee;--ink-2:#b3bcc7;--muted:#8a94a1;--line:#2c333c;--accent:#62b89c;--accent-ink:#86d0b6;--shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.35);color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 "IBM Plex Sans KR",system-ui,sans-serif;word-break:keep-all}
+main{max-width:880px;margin:0 auto;padding:clamp(3rem,10vh,6rem) clamp(1rem,4vw,2rem);display:grid;gap:1.6rem}
+.kicker{font:600 .74rem "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink)}
+h1{font:800 clamp(2rem,4vw,3rem)/1.1 "Bricolage Grotesque","IBM Plex Sans KR",sans-serif;letter-spacing:-.02em;margin:0}
+p{margin:0;color:var(--ink-2)}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:.8rem}
+a.deck{display:grid;gap:.35rem;border:1px solid var(--line);border-left:4px solid var(--accent);background:var(--panel);box-shadow:var(--shadow);padding:1rem 1.2rem;color:inherit;text-decoration:none;transition:border-color .15s}
+a.deck:hover{border-color:var(--accent)}
+a.deck b{font-size:1.15rem}
+a.deck small{font:500 .74rem "IBM Plex Mono",monospace;color:var(--muted)}
+a.deck span{font-size:.94rem;color:var(--ink-2)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <span class="kicker">team · 발표 자료</span>
+  <h1>동료에게 설명하는 기획과 결정</h1>
+  <p>팀 리뷰 전에 맥락을 맞추려고 만든 슬라이드 모음이다. 각 자료의 정본은 해당 저장소의 문서다.</p>
+  <ul>
+    <li><a class="deck" href="./qa-agent/">
+      <small>QA Agent · 기획 #285 · 2026-12</small>
+      <b>QA Agent 제품 재정의 — 릴리스 품질 기준을 지키는 도구</b>
+      <span>밖에서 보는 모니터링이던 QA Agent의 목적·대상 서비스·점검 범위를 다시 정하고, 회귀·몽키·코드베이스 검토와 실패 건 해결 관리, 요구사항 49건과 구현 순서를 설명한다.</span>
+    </a></li>
+  </ul>
+</main>
+</body>
+</html>
