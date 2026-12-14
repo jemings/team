@@ -308,26 +308,25 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
   <a href="#purpose"><span class="n">06</span><span>목적과 여섯 원칙</span></a>
   <a href="#lenses"><span class="n">07</span><span>네 가지 점검 방법</span></a>
   <a href="#targets"><span class="n">08</span><span>대상 서비스</span></a>
-  <a href="#conditions"><span class="n">09</span><span>점검마다 켜는 조건</span></a>
-  <a href="#regression"><span class="n">10</span><span>회귀 테스트</span></a>
-  <a href="#lifecycle"><span class="n">11</span><span>실패 건 한 개의 일생</span></a>
-  <a href="#rca"><span class="n">12</span><span>자동 원인 분석</span></a>
-  <a href="#monkey"><span class="n">13</span><span>몽키 테스트</span></a>
-  <a href="#codebase"><span class="n">14</span><span>코드베이스 검토</span></a>
-  <a href="#issues"><span class="n">15</span><span>이슈가 놓이는 자리</span></a>
-  <a href="#devenv"><span class="n">16</span><span>dev 환경과 Full 검증</span></a>
-  <a href="#roles"><span class="n">17</span><span>코드·LLM·사람의 몫</span></a>
-  <a href="#llm"><span class="n">18</span><span>LLM 전제</span></a>
-  <a href="#nots"><span class="n">19</span><span>하지 않는 것</span></a>
-  <a href="#reqs"><span class="n">20</span><span>요구사항 지도</span></a>
-  <a href="#road"><span class="n">21</span><span>구현 단위와 순서</span></a>
-  <a href="#tradeoffs"><span class="n">22</span><span>트레이드오프</span></a>
-  <a href="#followups"><span class="n">23</span><span>팀 규칙과 맞출 것</span></a>
-  <a href="#ask"><span class="n">24</span><span>함께 정할 것</span></a>
-  <a href="#now"><span class="n">25</span><span>지금 할 수 있는 일</span></a>
-  <a href="#wrap"><span class="n">26</span><span>정리</span></a>
-  <a href="#glossary"><span class="n">27</span><span>용어</span></a>
-  <a href="#refs"><span class="n">28</span><span>출처</span></a>
+  <a href="#regression"><span class="n">09</span><span>회귀 테스트</span></a>
+  <a href="#lifecycle"><span class="n">10</span><span>실패 건 한 개의 일생</span></a>
+  <a href="#rca"><span class="n">11</span><span>자동 원인 분석</span></a>
+  <a href="#monkey"><span class="n">12</span><span>몽키 테스트</span></a>
+  <a href="#codebase"><span class="n">13</span><span>코드베이스 검토</span></a>
+  <a href="#issues"><span class="n">14</span><span>이슈가 놓이는 자리</span></a>
+  <a href="#devenv"><span class="n">15</span><span>dev 환경과 Full 검증</span></a>
+  <a href="#roles"><span class="n">16</span><span>코드·LLM·사람의 몫</span></a>
+  <a href="#llm"><span class="n">17</span><span>LLM 전제</span></a>
+  <a href="#nots"><span class="n">18</span><span>하지 않는 것</span></a>
+  <a href="#reqs"><span class="n">19</span><span>요구사항 지도</span></a>
+  <a href="#road"><span class="n">20</span><span>구현 단위와 순서</span></a>
+  <a href="#tradeoffs"><span class="n">21</span><span>트레이드오프</span></a>
+  <a href="#followups"><span class="n">22</span><span>팀 규칙과 맞출 것</span></a>
+  <a href="#ask"><span class="n">23</span><span>함께 정할 것</span></a>
+  <a href="#now"><span class="n">24</span><span>지금 할 수 있는 일</span></a>
+  <a href="#wrap"><span class="n">25</span><span>정리</span></a>
+  <a href="#glossary"><span class="n">26</span><span>용어</span></a>
+  <a href="#refs"><span class="n">27</span><span>출처</span></a>
 </nav>
 <main>
 
@@ -392,7 +391,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
     <article class="card"><span class="num">문제 3 · 기획이 넘어섰다</span><h3>점검이 결과를 넘어 코드 자체로 들어간다</h3>
       <p><a href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md" target="_blank" rel="noopener">회귀·몽키 master plan</a>은 CI 결과를 보는 회귀, dev를 AI가 써 보는 몽키, 실패 건 해결 관리를 더했다. <a href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-10-codebase-review.md" target="_blank" rel="noopener">코드베이스 검토 plan</a>은 서비스 저장소의 <b>코드를 직접 읽는</b> 점검을 더했다.</p></article>
     <article class="card"><span class="num">문제 4 · 요구가 흩어졌다</span><h3>한곳에서 볼 수 없고, 같은 말이 다른 뜻이다</h3>
-      <p>master plan 셋, ag-studio 결정 기록 <a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0003-bug-hotfix-auto-assign.md" target="_blank" rel="noopener">0003</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0004-qa-agent-monkey-bug-improvement.md" target="_blank" rel="noopener">0004</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0005-qa-issues-in-service-repos-only.md" target="_blank" rel="noopener">0005</a>, <a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/process.md" target="_blank" rel="noopener">팀 프로세스 문서</a>, 기획 이슈 댓글에 나뉘어 있다. "핫픽스"처럼 <b>문서마다 뜻이 다른 말</b>도 있다(<a href="#glossary">27장 용어</a>).</p></article>
+      <p>master plan 셋, ag-studio 결정 기록 <a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0003-bug-hotfix-auto-assign.md" target="_blank" rel="noopener">0003</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0004-qa-agent-monkey-bug-improvement.md" target="_blank" rel="noopener">0004</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0005-qa-issues-in-service-repos-only.md" target="_blank" rel="noopener">0005</a>, <a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/process.md" target="_blank" rel="noopener">팀 프로세스 문서</a>, 기획 이슈 댓글에 나뉘어 있다. "핫픽스"처럼 <b>문서마다 뜻이 다른 말</b>도 있다(<a href="#glossary">26장 용어</a>).</p></article>
   </div>
 </div></section>
 
@@ -442,22 +441,23 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
   <div class="lens">
     <article style="--c:var(--accent)"><span class="no">① 밖에서 보기</span><h3>가용성 · API 점검 · 평가 · 지표</h3>
       <p>배포된 서비스를 주기적으로 찔러 보고 장애·품질 저하를 알린다. 지금 QA Agent가 하는 일이다.</p>
-      <dl><dt>환경</dt><dd>운영(<code>Base URL</code>) + 선택한 dev(<code>dev URL</code>)</dd><dt>이슈</dt><dd>알림(webhook·email·대시보드)</dd></dl>
+      <dl><dt>켜려면</dt><dd><code>Base URL</code> 등록 — 지금 그대로 돈다</dd><dt>환경</dt><dd>운영(<code>Base URL</code>) + 선택한 dev(<code>dev URL</code>)</dd><dt>이슈</dt><dd>알림(webhook·email·대시보드)</dd></dl>
       <p class="blind">못 보는 것: 아직 배포 안 된 코드 회귀</p></article>
     <article style="--c:var(--blue)"><span class="no">② 회귀 테스트<span class="new">새</span></span><h3>대상 저장소의 CI 결과</h3>
       <p>저장소를 연결하면 CI가 돌리는 테스트·검사가 <b>검증 항목</b>으로 나온다. 매일 밤 체크한 항목을 돌리고 실패를 이슈로 만든다.</p>
-      <dl><dt>환경</dt><dd>기본 브랜치(배포 전 변경도 잡는다)</dd><dt>이슈</dt><dd><code>[QA] 회귀 실패</code> → 현재 스프린트</dd></dl>
+      <dl><dt>켜려면</dt><dd>github.com 저장소 연결 + 검증 항목 목록 확인</dd><dt>환경</dt><dd>기본 브랜치(배포 전 변경도 잡는다)</dd><dt>이슈</dt><dd><code>[QA] 회귀 실패</code> → 현재 스프린트</dd></dl>
       <p class="blind">못 보는 것: 사람이 테스트로 써 두지 않은 문제</p></article>
     <article style="--c:var(--amber)"><span class="no">③ 몽키 테스트<span class="new">새</span></span><h3>dev를 AI가 사람처럼 써 본다</h3>
       <p>회귀 테스트한 버전을 dev에 올리고 밤새 AI가 무작위로 써 본다. 신호 수집·재현 확인·분류는 코드가 한다.</p>
-      <dl><dt>환경</dt><dd>dev 배포만(prod 배포 안 함)</dd><dt>이슈</dt><dd>몽키 버그 → 현재 스프린트 / 몽키 개선 → 백로그</dd></dl>
+      <dl><dt>켜려면</dt><dd><code>dev URL</code>·배포 저장소 등록 + 서비스 팀 확인 · 기본 꺼짐</dd><dt>환경</dt><dd>dev 배포만(prod 배포 안 함)</dd><dt>이슈</dt><dd>몽키 버그 → 현재 스프린트 / 몽키 개선 → 백로그</dd></dl>
       <p class="blind">못 보는 것: 화면에 드러나지 않는 코드 문제</p></article>
     <article style="--c:var(--red)"><span class="no">④ 코드베이스 검토<span class="new">새</span></span><h3>서비스 저장소의 코드를 직접 읽는다</h3>
       <p>안티패턴 · 비효율 · 코드 중복 · 취약점 · 구조 개선 후보를 찾는다. 근거는 결정적 분석 도구의 신호다.</p>
-      <dl><dt>환경</dt><dd>대상 커밋의 파일(읽기 전용, 실행 안 함)</dd><dt>이슈</dt><dd>개선·취약점 → 모두 백로그, 담당 없음</dd></dl>
+      <dl><dt>켜려면</dt><dd>github.com 저장소 연결 + 서비스별 켜기 · 기본 꺼짐</dd><dt>환경</dt><dd>대상 커밋의 파일(읽기 전용, 실행 안 함)</dd><dt>이슈</dt><dd>개선·취약점 → 모두 백로그, 담당 없음</dd></dl>
       <p class="blind">못 보는 것: 실행해야 드러나는 동작(범위 밖)</p></article>
   </div>
   <p class="easy"><b>왜 넷 다 필요한가</b>회귀는 사람이 써 둔 테스트만, 몽키는 dev에서 보이는 것만 잡는다. 코드에만 있는 문제는 지금 <b>아무도 보지 않는다</b> — 코드베이스 검토가 그 빈자리를 맡는다. 이것은 팀 규칙이 요구한 점검이 아니라 기획 결정(2026-12-10)이라, 요구사항에서 팀(T)이 아니라 기능(F) 행으로 둔다.</p>
+  <p class="easy"><b>켜는 것은 서비스 팀</b>저장소를 연결하지 않아도 지금 점검은 그대로 돈다. 새 점검은 모두 서비스 팀이 켜야 돌고, 기본은 꺼져 있다. 하나씩 따로 켤 수 있고, 회귀와 코드베이스 검토는 서비스 팀이 목록·첫 결과를 확인하기 전에는 이슈를 내지 않는다.</p>
 </div></section>
 
 <section class="slide" id="targets"><div class="inner">
@@ -478,29 +478,11 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
     <p class="callout"><b>대상이 아닌 것</b> — ag-dev-story(개발 블로그), a20(개인 환경), <code>skills/</code> 아래 팀 스킬 원본. ag-studio 자체는 팀 프로세스 저장소라 점검하지 않고 QA 이슈도 만들지 않는다(<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0005-qa-issues-in-service-repos-only.md" target="_blank" rel="noopener">결정 기록 0005</a>).</p>
     <p class="callout"><b>저장소 사실</b> — 모두 <code>dev-team-404</code> 조직의 비공개 저장소, 기본 브랜치 <code>main</code>. 그래서 회귀 테스트의 전제(github.com 저장소)와 코드베이스 검토 취약점 이슈의 전제(수정 전에 밖에 보이지 않음)를 모두 충족한다.</p>
   </div>
-  <p class="note">서비스별 요구가 "기록 없음"인 서비스가 셋이다. 새 요구는 QA-Agent 저장소 이슈로 받는다(24장).</p>
-</div></section>
-
-<section class="slide" id="conditions"><div class="inner">
-  <span class="kicker">09 — 점검마다 켜는 조건 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-10-qa-agent-product-redefinition.md#2-대상-서비스" target="_blank" rel="noopener">ADR §2 대상 서비스</a></span>
-  <h2>저장소를 연결하지 않아도 지금 점검은 그대로 돈다</h2>
-  <div class="tbl"><table>
-    <thead><tr><th>점검</th><th>대상이 되는 조건</th><th>기본값</th></tr></thead>
-    <tbody>
-      <tr><td>밖에서 보는 점검 — 운영 환경</td><td><code>Base URL</code>로 등록한 서비스</td><td>지금처럼 돈다</td></tr>
-      <tr><td>같은 점검 — dev 환경</td><td><code>dev URL</code>을 등록한 서비스. 환경을 골라 실행하고 결과는 운영과 따로 기록</td><td>수동 실행·dev 일정만</td></tr>
-      <tr><td>회귀 테스트 · 이슈 · 실패 건 추적</td><td>github.com 저장소를 연결한 서비스</td><td>연결하면 목록 확인 뒤부터</td></tr>
-      <tr><td>CI 미등록 테스트</td><td><code>dev-team-404</code> 조직 저장소만. 사람이 명령을 보고 켜야 돈다</td><td>꺼짐</td></tr>
-      <tr><td>몽키 테스트</td><td><code>dev URL</code>과 배포 저장소 링크를 등록하고 <b>서비스 팀이 켜기를 확인</b>한 서비스</td><td>꺼짐</td></tr>
-      <tr><td>자동 원인 분석</td><td>서비스별로 켠 서비스</td><td>꺼짐</td></tr>
-      <tr><td>코드베이스 검토</td><td>github.com 저장소를 연결하고 서비스별로 켠 서비스. 서비스 팀이 첫 결과를 확인하기 전에는 이슈를 만들지 않는다</td><td>꺼짐</td></tr>
-    </tbody>
-  </table></div>
-  <p class="easy"><b>왜 따로 두나</b>새 점검이 기존 서비스를 흔들지 않게 하려는 것이다. 저장소 연결·dev 등록·켜기는 모두 서비스 팀의 선택이고, 하나씩 켤 수 있다.</p>
+  <p class="note">서비스별 요구가 "기록 없음"인 서비스가 셋이다. 새 요구는 QA-Agent 저장소 이슈로 받는다(23장).</p>
 </div></section>
 
 <section class="slide" id="regression"><div class="inner">
-  <span class="kicker">10 — 회귀 테스트 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#3-한눈에-보기" target="_blank" rel="noopener">회귀 plan §3 한눈에 보기</a> <a class="src" href="https://github.com/dev-team-404/QA-Agent/issues/286" target="_blank" rel="noopener">#286</a></span>
+  <span class="kicker">09 — 회귀 테스트 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#3-한눈에-보기" target="_blank" rel="noopener">회귀 plan §3 한눈에 보기</a> <a class="src" href="https://github.com/dev-team-404/QA-Agent/issues/286" target="_blank" rel="noopener">#286</a></span>
   <h2>CI가 이미 돌리는 테스트를 매일 밤 다시 돌려, 회귀를 하루 단위로 잡는다</h2>
   <div class="flow" style="--n:5">
     <div><span class="who code">코드</span><span class="who llm">LLM</span><b>검증 항목 자동 발견</b><p>워크플로 YAML을 파싱해 잡·스텝을 뽑고, LLM은 각 스텝의 종류(테스트·린트·빌드·E2E)를 분류하고 이름만 붙인다.</p></div>
@@ -518,7 +500,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="lifecycle"><div class="inner">
-  <span class="kicker">11 — 실패 건 한 개의 일생 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#49-실패-건-추적" target="_blank" rel="noopener">회귀 plan §4.9 실패 건 추적</a></span>
+  <span class="kicker">10 — 실패 건 한 개의 일생 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#49-실패-건-추적" target="_blank" rel="noopener">회귀 plan §4.9 실패 건 추적</a></span>
   <h2>"고쳤다"는 병합이 아니라 다음 회귀 통과로 확인한다</h2>
   <div class="life" id="life">
     <ol class="track">
@@ -545,12 +527,12 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="rca"><div class="inner">
-  <span class="kicker">12 — 자동 원인 분석 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#410-자동-원인-분석" target="_blank" rel="noopener">회귀 plan §4.10</a></span>
+  <span class="kicker">11 — 자동 원인 분석 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#410-자동-원인-분석" target="_blank" rel="noopener">회귀 plan §4.10</a></span>
   <h2>사람은 조사부터가 아니라 고치는 데서 시작한다</h2>
   <div class="grid g2" style="align-items:start">
     <div style="display:grid;gap:.8rem">
       <div class="flow" style="--n:3">
-        <div><b>회귀 직후 시작</b><p>회귀·몽키 회차가 이슈를 만들거나 <code>수정 실패</code>를 코멘트한 <b>직후</b> 실행기가 집는다. 일정이나 일일 배치를 기다리지 않는다.</p></div>
+        <div><b>회귀 직후 시작</b><p>서비스별로 켠 서비스에서, 회귀·몽키 회차가 이슈를 만들거나 <code>수정 실패</code>를 코멘트한 <b>직후</b> 실행기가 집는다. 일정이나 일일 배치를 기다리지 않는다.</p></div>
         <div><b>읽기 전용으로 분석</b><p>실패 커밋을 읽기 전용으로 체크아웃하고, <b>목록·파일 읽기·검색</b> 도구만 쥔 LLM이 로그와 코드를 읽는다. 셸·쓰기·네트워크 도구는 없다.</p></div>
         <div><b>댓글과 라벨</b><p>결과를 이슈 댓글로 남기고 상태 라벨을 바꾼다. 원인 커밋은 QA Agent가 범위·팀원으로 검증해 유발자를 담당자에 더한다.</p></div>
       </div>
@@ -575,7 +557,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="monkey"><div class="inner">
-  <span class="kicker">13 — 몽키 테스트 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#411-몽키-테스트" target="_blank" rel="noopener">회귀 plan §4.11</a> <a class="src" href="https://github.com/dev-team-404/QA-Agent/issues/287" target="_blank" rel="noopener">#287</a></span>
+  <span class="kicker">12 — 몽키 테스트 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#411-몽키-테스트" target="_blank" rel="noopener">회귀 plan §4.11</a> <a class="src" href="https://github.com/dev-team-404/QA-Agent/issues/287" target="_blank" rel="noopener">#287</a></span>
   <h2>밤사이 AI가 dev를 먼저 써 보고, 아침에 이슈로 남긴다</h2>
   <div class="night" role="img" aria-label="밤 타임라인: 22시 회귀 회차, 02시부터 06시까지 몽키 회차">
     <div class="bar">
@@ -599,7 +581,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="codebase"><div class="inner">
-  <span class="kicker">14 — 코드베이스 검토 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-10-codebase-review.md#3-한눈에-보기" target="_blank" rel="noopener">코드베이스 검토 plan §3</a> <a class="src" href="https://github.com/dev-team-404/QA-Agent/issues/295" target="_blank" rel="noopener">#295</a></span>
+  <span class="kicker">13 — 코드베이스 검토 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-10-codebase-review.md#3-한눈에-보기" target="_blank" rel="noopener">코드베이스 검토 plan §3</a> <a class="src" href="https://github.com/dev-team-404/QA-Agent/issues/295" target="_blank" rel="noopener">#295</a></span>
   <h2>코드를 직접 읽되, 이슈의 근거는 결정적 도구의 신호다</h2>
   <div class="flow" style="--n:5">
     <div><span class="who code">코드</span><b>입력 수집</b><p>대상 ref의 head SHA를 고정해 그 커밋의 파일을 읽기 전용으로 모은다. 지난 회차와 같은 SHA면 건너뛴다.</p></div>
@@ -617,7 +599,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="issues"><div class="inner">
-  <span class="kicker">15 — 이슈가 놓이는 자리 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#2-추천-타이틀" target="_blank" rel="noopener">회귀 plan §2 이슈 제목 규칙</a> <a class="src" href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0005-qa-issues-in-service-repos-only.md" target="_blank" rel="noopener">결정 기록 0005</a></span>
+  <span class="kicker">14 — 이슈가 놓이는 자리 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#2-추천-타이틀" target="_blank" rel="noopener">회귀 plan §2 이슈 제목 규칙</a> <a class="src" href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0005-qa-issues-in-service-repos-only.md" target="_blank" rel="noopener">결정 기록 0005</a></span>
   <h2>QA 이슈는 해당 서비스 저장소에만, 제목은 <code>[QA]</code>로 시작한다</h2>
   <div class="tbl"><table>
     <thead><tr><th>이슈</th><th>제목 모양</th><th>Project에 놓이는 자리</th><th>담당</th></tr></thead>
@@ -639,7 +621,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="devenv"><div class="inner">
-  <span class="kicker">16 — dev 환경과 Full 검증 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#412-dev-환경-점검" target="_blank" rel="noopener">회귀 plan §4.12</a></span>
+  <span class="kicker">15 — dev 환경과 Full 검증 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#412-dev-환경-점검" target="_blank" rel="noopener">회귀 plan §4.12</a></span>
   <h2><code>dev URL</code>은 몽키만 쓰는 값이 아니라 서비스의 dev 환경 정보다</h2>
   <div class="lanes">
     <section class="lane bad"><header><h3>지금</h3><span>서비스 = 운영 주소 하나</span></header>
@@ -661,7 +643,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="roles"><div class="inner">
-  <span class="kicker">17 — 누가 무엇을 정하나 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-10-qa-agent-product-redefinition.md#3-점검-범위" target="_blank" rel="noopener">ADR §3 하지 않는 것</a></span>
+  <span class="kicker">16 — 누가 무엇을 정하나 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-10-qa-agent-product-redefinition.md#3-점검-범위" target="_blank" rel="noopener">ADR §3 하지 않는 것</a></span>
   <h2>LLM은 제안하고, 코드가 판정하고, 사람이 결정한다</h2>
   <div class="tbl"><table>
     <thead><tr><th style="width:33%"><span class="who llm">LLM</span> 제안만 한다</th><th style="width:33%"><span class="who code">코드</span> 판정한다</th><th><span class="who human">사람</span> 결정한다</th></tr></thead>
@@ -677,7 +659,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="llm"><div class="inner">
-  <span class="kicker">18 — LLM 전제 (2026-12-11 개정) <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-11-on-prem-llm-profile-for-new-roles.md" target="_blank" rel="noopener">LLM 프로파일 ADR</a></span>
+  <span class="kicker">17 — LLM 전제 (2026-12-11 개정) <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-11-on-prem-llm-profile-for-new-roles.md" target="_blank" rel="noopener">LLM 프로파일 ADR</a></span>
   <h2>새 역할은 기존 리뷰 게이트웨이를 나눠 쓰지 않고, 새 on-prem 엔드포인트를 쓴다</h2>
   <div class="grid g4">
     <article class="card"><span class="num">LLM 프로파일</span><h3>엔드포인트마다 한 묶음</h3><p>접속(주소·키·모델 id), 호출 한도를 지키는 페이서와 동시 요청 상한, 역할별 추론 설정. 한 프로파일의 429 대기가 다른 프로파일을 막지 않는다.</p></article>
@@ -689,14 +671,14 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="nots"><div class="inner">
-  <span class="kicker">19 — 범위의 다른 쪽 끝 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-10-qa-agent-product-redefinition.md#3-점검-범위" target="_blank" rel="noopener">ADR §3 하지 않는 것</a></span>
+  <span class="kicker">18 — 범위의 다른 쪽 끝 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-10-qa-agent-product-redefinition.md#3-점검-범위" target="_blank" rel="noopener">ADR §3 하지 않는 것</a></span>
   <h2>하지 않는 것을 먼저 못 박아 둔다</h2>
   <ul class="nots">
     <li><b>테스트·대상 코드를 직접 실행하지 않는다</b><p>대상 CI와 QA 실행 워크플로가 GitHub Actions에서 실행하고, QA Agent는 디스패치·관측만 한다.</p></li>
     <li><b>대상 저장소의 코드·설정을 바꾸지 않는다</b><p>수정 PR은 사람이 만든다. 자동 원인 분석·코드베이스 검토가 쓰는 것은 이슈와 라벨뿐이다.</p></li>
     <li><b>병합하지 않고, 이슈를 자동으로 닫지 않는다</b><p>Project 상태도 동기화하지 않는다. 만들 때의 지정과 스프린트 이월만 예외다.</p></li>
     <li><b>prod에 배포하지 않는다</b><p>몽키는 dev 배포만 쓰고, dev 환경 점검은 이미 올라간 dev를 볼 뿐이다.</p></li>
-    <li><b>LLM이 판정하지 않는다</b><p>이슈를 낼지는 코드가 정한다(17장).</p></li>
+    <li><b>LLM이 판정하지 않는다</b><p>이슈를 낼지는 코드가 정한다(16장).</p></li>
     <li><b>ag-studio에 QA 이슈를 만들지 않는다</b><p>QA 결과 이슈는 해당 서비스 저장소에만 만든다.</p></li>
     <li><b>dev 결과를 운영 지표에 합치지 않는다</b><p>장애 상태·알림·품질 비교 지표는 운영만 본다.</p></li>
     <li><b>후속 후보는 재개 조건과 함께 미룬다</b><p>GitHub Actions 밖의 CI, github.com 밖 저장소, 정기 릴리스 배포 직후 회귀 실행 등은 각 plan의 범위 밖 절(<a href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#12-범위-밖과-후속-후보" target="_blank" rel="noopener">회귀·몽키</a> · <a href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-10-codebase-review.md#12-범위-밖과-후속-후보" target="_blank" rel="noopener">코드베이스 검토</a> · <a href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-09-21-service-experience-qa.md#16-범위-밖-항목과-재개-조건" target="_blank" rel="noopener">Service·Experience QA</a>)이 갖는다.</p></li>
@@ -704,7 +686,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="reqs"><div class="inner">
-  <span class="kicker">20 — 요구사항 지도 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-10-qa-agent-product-redefinition.md#요구사항-목록" target="_blank" rel="noopener">ADR §요구사항 목록</a></span>
+  <span class="kicker">19 — 요구사항 지도 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-10-qa-agent-product-redefinition.md#요구사항-목록" target="_blank" rel="noopener">ADR §요구사항 목록</a></span>
   <h2>요구사항 49건 — 지금 코드에 있는 것은 네 건이다</h2>
   <div class="req" id="req">
     <div class="req-ctl" role="group" aria-label="상태로 걸러 보기">
@@ -723,7 +705,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="road"><div class="inner">
-  <span class="kicker">21 — 구현 단위와 순서 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#10-구현-단위-제안" target="_blank" rel="noopener">회귀 plan §10</a></span>
+  <span class="kicker">20 — 구현 단위와 순서 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/plans/2026-12-07-regression-test.md#10-구현-단위-제안" target="_blank" rel="noopener">회귀 plan §10</a></span>
   <h2>회귀·몽키·dev 점검은 92인일, Task A~L로 나눠 쌓는다</h2>
   <div class="plan4">
     <section><h3>기반</h3>
@@ -752,10 +734,10 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="tradeoffs"><div class="inner">
-  <span class="kicker">22 — 대가 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-10-qa-agent-product-redefinition.md#트레이드오프" target="_blank" rel="noopener">ADR §트레이드오프</a></span>
+  <span class="kicker">21 — 대가 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-10-qa-agent-product-redefinition.md#트레이드오프" target="_blank" rel="noopener">ADR §트레이드오프</a></span>
   <h2>얻는 만큼 묶이고, 늘고, 기다린다</h2>
   <div class="qa">
-    <div><h3>GitHub와 팀 규칙에 묶인다</h3><p>Actions·이슈·PR, Project·스프린트 규칙(결정 기록 <a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0003-bug-hotfix-auto-assign.md" target="_blank" rel="noopener">0003</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0004-qa-agent-monkey-bug-improvement.md" target="_blank" rel="noopener">0004</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0005-qa-issues-in-service-repos-only.md" target="_blank" rel="noopener">0005</a>)을 전제한다. 팀 규칙이 바뀌면 제품도 따라 바뀐다. 지금도 ag-studio 문서와 어긋나는 곳이 있다(23장).</p></div>
+    <div><h3>GitHub와 팀 규칙에 묶인다</h3><p>Actions·이슈·PR, Project·스프린트 규칙(결정 기록 <a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0003-bug-hotfix-auto-assign.md" target="_blank" rel="noopener">0003</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0004-qa-agent-monkey-bug-improvement.md" target="_blank" rel="noopener">0004</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0005-qa-issues-in-service-repos-only.md" target="_blank" rel="noopener">0005</a>)을 전제한다. 팀 규칙이 바뀌면 제품도 따라 바뀐다. 지금도 ag-studio 문서와 어긋나는 곳이 있다(22장).</p></div>
     <div><h3>코드가 on-prem LLM으로 간다</h3><p>코드베이스 검토는 서비스 코드를 LLM에 보낸다. 사용 허용 범위는 사내 확인에 기대고, 오탐이 백로그를 채울 수 있다.</p></div>
     <div><h3>분석 부하가 회귀 직후에 몰린다</h3><p>같은 실패가 이어질 뿐인 이슈는 다시 분석하지 않는다. 그래서 실패 모양만 바뀐 이슈는 사람이 라벨을 다시 붙이기 전까지 첫 분석이 남는다. "직후"는 폴링 주기만큼 늦다.</p></div>
     <div><h3>dev 점검은 부하를 늘린다</h3><p>점검 수·LLM 평가 호출·dev 서버 요청이 는다. 그래서 상시 일정이 아니라 수동 실행과 서비스가 더한 dev 일정으로만 돈다.</p></div>
@@ -765,7 +747,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="followups"><div class="inner">
-  <span class="kicker">23 — 팀 규칙(ag-studio)과 맞출 것 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-10-qa-agent-product-redefinition.md#후속" target="_blank" rel="noopener">ADR §후속</a></span>
+  <span class="kicker">22 — 팀 규칙(ag-studio)과 맞출 것 <a class="src" href="https://github.com/dev-team-404/QA-Agent/blob/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d/docs/decisions/2026-12-10-qa-agent-product-redefinition.md#후속" target="_blank" rel="noopener">ADR §후속</a></span>
   <h2>제품 결정과 어긋나거나 비어 있는 팀 문서 네 곳</h2>
   <div class="fix">
     <article><h3>① <a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/process.md#핫픽스" target="_blank" rel="noopener">핫픽스 절</a> · <a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0003-bug-hotfix-auto-assign.md" target="_blank" rel="noopener">결정 기록 0003</a> · <a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/guides/github-project.md#핫픽스-task" target="_blank" rel="noopener">핫픽스 Task 절</a></h3>
@@ -785,7 +767,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="ask"><div class="inner">
-  <span class="kicker">24 — 팀 리뷰에서</span>
+  <span class="kicker">23 — 팀 리뷰에서</span>
   <h2>함께 정하고 싶은 것</h2>
   <div class="duo">
     <section class="on"><h3>이번 리뷰에서 확정할 것</h3>
@@ -799,7 +781,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
       <ul>
         <li><b>서비스별 요구를 QA-Agent 저장소 이슈로</b> — AgentAppStore · AgentToolbox · agent-meter는 아직 기록이 없다. 열린 이슈와 겹치면 거기에 쌓는다</li>
         <li><b>몽키·코드베이스 검토를 켤 첫 서비스</b> — QA-Agent 다음 순서를 정한다</li>
-        <li><b>ag-studio 문서 고침</b> — 23장의 네 곳</li>
+        <li><b>ag-studio 문서 고침</b> — 22장의 네 곳</li>
         <li><b>사내 확인</b> — LLM 키의 소비자별 발급과 사용 허용 범위(별도 사내 이슈)</li>
       </ul></section>
   </div>
@@ -807,7 +789,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
 </div></section>
 
 <section class="slide" id="now"><div class="inner">
-  <span class="kicker">25 — 동료들에게</span>
+  <span class="kicker">24 — 동료들에게</span>
   <h2>구현을 기다리지 않고 서비스 팀이 지금 할 수 있는 일</h2>
   <div class="todo">
     <div><b>새 기능에는 QA Agent 점검을 함께 더한다</b><p>릴리스 품질 기준이다. 서비스·체크·API 점검·평가 설정은 지금도 화면에서 등록하고 고칠 수 있다(T2, 구현됨).</p></div>
@@ -863,7 +845,7 @@ main a[target="_blank"]::after{content:"↗";display:inline-block;margin-left:.1
     <div>⑥ 이슈 <b><a href="https://github.com/dev-team-404/QA-Agent/issues/285" target="_blank" rel="noopener">#285</a></b>(기획 — 제품 재정의와 요구사항 수집), <b><a href="https://github.com/dev-team-404/QA-Agent/issues/286" target="_blank" rel="noopener">#286</a></b>(회귀 테스트), <b><a href="https://github.com/dev-team-404/QA-Agent/issues/287" target="_blank" rel="noopener">#287</a></b>(몽키 테스트), <b><a href="https://github.com/dev-team-404/QA-Agent/issues/295" target="_blank" rel="noopener">#295</a></b>(코드베이스 검토)<small> — dev-team-404/QA-Agent</small></div>
     <div>⑦ ag-studio 팀 규칙 <b><a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/process.md" target="_blank" rel="noopener">process.md</a></b>(<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/process.md#p1-스프린트" target="_blank" rel="noopener">P1</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/process.md#p2-task-처리" target="_blank" rel="noopener">P2</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/process.md#p3-릴리스" target="_blank" rel="noopener">P3</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/process.md#핫픽스" target="_blank" rel="noopener">핫픽스</a>·<a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/process.md#p5-장애-대응" target="_blank" rel="noopener">P5</a>), <b><a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0003-bug-hotfix-auto-assign.md" target="_blank" rel="noopener">결정 기록 0003</a></b>(버그 핫픽스 자동 담당) · <b><a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0004-qa-agent-monkey-bug-improvement.md" target="_blank" rel="noopener">0004</a></b>(몽키 버그·개선) · <b><a href="https://github.com/dev-team-404/ag-studio/blob/main/docs/decisions/0005-qa-issues-in-service-repos-only.md" target="_blank" rel="noopener">0005</a></b>(QA 이슈는 서비스 저장소에만)</div>
   </div>
-  <p class="note">읽는 법: 표시가 없는 문장은 위 ADR·plan·팀 규칙에 적힌 내용이다. 12장의 댓글은 형식을 보이려는 지어낸 예시다. 사내 환경 사실(배포·러너·네트워크·호스트)과 LLM 실측 값은 이 공개 자료에 옮기지 않았다.</p>
+  <p class="note">읽는 법: 표시가 없는 문장은 위 ADR·plan·팀 규칙에 적힌 내용이다. 11장의 댓글은 형식을 보이려는 지어낸 예시다. 사내 환경 사실(배포·러너·네트워크·호스트)과 LLM 실측 값은 이 공개 자료에 옮기지 않았다.</p>
   <div class="footer">QA Agent 제품 재정의 · 기획 <a href="https://github.com/dev-team-404/QA-Agent/issues/285" target="_blank" rel="noopener">#285</a> · 사실 확인 기준 QA-Agent main <a href="https://github.com/dev-team-404/QA-Agent/commit/9db9b4ad9ae460fd3d0eed9b69c3499a15e3d64d" target="_blank" rel="noopener">9db9b4ad</a> (2026-12-11 LLM 전제 개정 반영) · 요구사항 상태는 ADR 기준 시점 0a8fa37e</div>
 </div></section>
 
